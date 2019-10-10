@@ -7,3 +7,5 @@ Sometimes, it's possible that if you start the VM some time before the network, 
 ```
 minikube ssh -- docker run -i --rm --privileged --pid=host debian nsenter -t 1 -m -u -n -i date -u $(date -u +%m%d%H%M%Y)
 ``` 
+
+Reference: https://github.com/kubernetes/minikube/issues/1378
